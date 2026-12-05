@@ -1,0 +1,20 @@
+{
+  "name": "toree",
+  "package": "toree",
+  "version": "1.0.0",
+  "title": "مكتبة toree — مكتبة toree للغة APL للغة APL",
+  "description": "مكتبة toree للغة APL. كلمات عربية للغة APL تلف حزمة toree.",
+  "entry": "toree_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "toree"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "toree"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-toree"
+}
